@@ -1,5 +1,3 @@
-Welcome to the Exiragor.github.io wiki!
-
 # Лебедев Александр Михайлович.
 # ИДБ-14-13
 
