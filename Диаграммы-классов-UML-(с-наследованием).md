@@ -2,7 +2,7 @@
 
 ***
 
-![uml diagram](https://exiragor.github.io/uml.PNG)
+![Диаграмма классов UML](https://exiragor.github.io/uml.PNG)
 
 _P1 – общий поток персонала_
 
