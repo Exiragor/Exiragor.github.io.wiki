@@ -44,7 +44,7 @@ _На диаграмме классы представлены в рамках, 
 # На второй модуль
 Задача: добавление новых сотрудников.
 ## JSON-файл решения задачи
-`
+```
 {
 	"new_persons": [
 		{
@@ -81,7 +81,21 @@ _На диаграмме классы представлены в рамках, 
 		},
 	]
 }
-`
+```
+## UNIT-тест
+```
+<script>
+var jsonStr = '{ "new_persons": [ ' +
+'{ "person": { "name": "Александр", "lastname": "Лебедев", "age": 21, }, "person_1": { "middlename": "Михайлович", "expirience": 1.500, } }, ' +
+'{ "person": { "name": "Алексей", "lastname": "Медведев", "age": 25, }, "person_2": { "post": "менеджер", "salary": 50000.000, } }, ' +
+'{ "person": { "name": "Владимир", "lastname": "Щуков", "age": 20, }, "person_3": { "item": "компьютер" } }, ' +
+'] }';
+
+obj = JSON.parse(jsonStr);
+console.log(obj.new_persons[0].person.name);
+console.log(obj.new_persons[1].person_2.salary);
+</script>
+```
 
 
 
